@@ -1,0 +1,70 @@
+OpenROAD 26Q4-518-gbc739caf43 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /home/derwinralph/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_db ./results/nangate45/uart/base/6_1_fill.odb
+read_sdc ./results/nangate45/uart/base/6_1_fill.sdc
+source /home/derwinralph/OpenROAD-flow-scripts/flow/platforms/nangate45/setRC.tcl
+write_db ./results/nangate45/uart/base/6_final.odb
+write_sdc -no_timestamp ./results/nangate45/uart/base/6_final.sdc
+Deleted 0 routing obstructions
+Elapsed time: 0:00.28[h:]min:sec. CPU time: user 0.28 sys 0.02 (108%). Peak memory: 31364KB.
+Global output passed lec test
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /home/derwinralph/OpenROAD-flow-scripts/flow/platforms/nangate45/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation uart (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 10318 rc segments
+[INFO RCX-0439] Coupling Cap extraction uart ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 48% of 18686 wires extracted
+[INFO RCX-0442] 100% of 18686 wires extracted
+[INFO RCX-0045] Extract 4187 nets, 14152 rsegs, 14152 caps, 28150 ccs
+[INFO RCX-0443] 4187 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 8.69e-04 W
+Supply voltage   : 1.10e+00 V
+Worstcase voltage: 1.10e+00 V
+Average voltage  : 1.10e+00 V
+Average IR drop  : 4.74e-04 V
+Worstcase IR drop: 8.72e-04 V
+Percentage drop  : 0.08 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 8.69e-04 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 8.60e-04 V
+Average voltage  : 5.04e-04 V
+Average IR drop  : 5.04e-04 V
+Worstcase IR drop: 8.60e-04 V
+Percentage drop  : 0.08 %
+######################################
+Cell type report:                       Count       Area
+  Fill cell                              2711    4723.10
+  Tap cell                                144      38.30
+  Clock buffer                             97     113.58
+  Timing Repair Buffer                   1705    1362.72
+  Inverter                                 99      52.67
+  Clock inverter                           21      14.90
+  Sequential cell                         409    1971.59
+  Multi-Input combinational cell         1413    2065.22
+  Total                                  6599   10342.08
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 5619 um^2 54% utilization.
+[WARNING GUI-0076] Could not find the Qt platform plugin "wayland" in ""
+Elapsed time: 0:04.26[h:]min:sec. CPU time: user 4.77 sys 0.52 (124%). Peak memory: 225596KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             0        0     1.07       30 N/A
